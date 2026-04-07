@@ -1,5 +1,6 @@
 
 #include <stdio.h>
+#include <Windows.h>
 
 // 모든 서식을 기본값으로 되돌리는 매크로
 #define COLOR_RESET "\x1b[0m"
@@ -67,6 +68,8 @@ int move_cursor(int x, int y);
 
 int menu = 1;
 int isRunning = 1;
+int y = 30;
+int y2 = 30;
 
 int RenderTitle()
 {
@@ -134,23 +137,35 @@ int RenderTitle()
 
 int MainGame()
 {
-	system("cls");
-	printf("그날, 우리는 처음 만났다...\n");
-	printf("나는 아직도 그 순간을 잊지 못한다.\n");
-
-	char a = getch();
-	if (a == 13)
+	while (y > 2)
 	{
+
+		move_cursor(1, y);
+		printf("그날, 우리는 처음 만났다...\n");
+		y--;
+		Sleep(100);
 		system("cls");
-		move_cursor(0, 5);
-		printf("첫사랑 : 안녕?");
-		getch();
+		if (y == 1)
+		{
+			goto text2;
+		}
+	}
+	
+text2:
+	while (y2 > 2)
+	{
+		move_cursor(1, 1);
+		printf("그날, 우리는 처음 만났다...\n");
+		move_cursor(1, y2);
+		printf("첫사랑 : 안녕?\n");
+		y2--;
+		Sleep(100); 
 		system("cls");
 	}
 
-	return 1;
-
 }
+
+
 
 void set_color(int code)
 {
