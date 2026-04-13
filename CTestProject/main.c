@@ -1,6 +1,4 @@
-
 #include <stdio.h>
-#include <Windows.h>
 
 // ¸ðµç ¼­½ÄÀ» ±âº»°ªÀ¸·Î µÇµ¹¸®´Â ¸ÅÅ©·Î
 #define COLOR_RESET "\x1b[0m"
@@ -68,8 +66,6 @@ int move_cursor(int x, int y);
 
 int menu = 1;
 int isRunning = 1;
-int y = 30;
-int y2 = 30;
 
 int RenderTitle()
 {
@@ -137,35 +133,59 @@ int RenderTitle()
 
 int MainGame()
 {
+	int y = 25;
+
+	system("cls");
+
+	while (y > 0)
+	{
+		move_cursor(0, y + 1);
+		printf("                         ");
+		move_cursor(0, y);
+		printf("Ã¹»ç¶û : ³Í ¿Ö ¸Ç³¯ ´Ê¾î?");
+		Sleep(100);
+		y = y - 1;
+	}
+
+	y = 25;
+
 	while (y > 2)
 	{
+		move_cursor(0, 0);
+		printf("Ã¹»ç¶û : ³Í ¿Ö ¸Ç³¯ ´Ê¾î?");
 
-		move_cursor(1, y);
-		printf("±×³¯, ¿ì¸®´Â Ã³À½ ¸¸³µ´Ù...\n");
-		y--;
+		move_cursor(0, y + 1);
+		printf("                                      ");
+		move_cursor(0, y);
+		printf("Çã±Ôºó : ¾î..¾îÁ¦ ¹ã¿¡ ¹¹Á» ÇÏ´Ù°¡....");
 		Sleep(100);
-		system("cls");
-		if (y == 1)
-		{
-			goto text2;
-		}
+		y = y - 1;
 	}
-	
-text2:
-	while (y2 > 2)
+
+	y = 25;
+
+	while (y > 4)
 	{
-		move_cursor(1, 1);
-		printf("±×³¯, ¿ì¸®´Â Ã³À½ ¸¸³µ´Ù...\n");
-		move_cursor(1, y2);
-		printf("Ã¹»ç¶û : ¾È³ç?\n");
-		y2--;
-		Sleep(100); 
-		system("cls");
+		move_cursor(0, 0);
+		printf("Ã¹»ç¶û : ³Í ¿Ö ¸Ç³¯ ´Ê¾î?");
+
+		move_cursor(0, 3);
+		printf("Çã±Ôºó : ¾î..¾îÁ¦ ¹ã¿¡ ¹¹Á» ÇÏ´Ù°¡....");
+
+		move_cursor(0, y + 1);
+		printf("              ");
+		move_cursor(0, y);
+		printf("Ã¹»ç¶û : Á×¾î.");
+		Sleep(100);
+		y = y - 1;
 	}
 
+	printf("\n\n Game Over\n¾Æ¹« Å°³ª ´©¸£¼¼¿ä");
+	int a = getch();
+	system("cls");
+
+	return 1;
 }
-
-
 
 void set_color(int code)
 {

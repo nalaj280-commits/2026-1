@@ -33,7 +33,9 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CProject13_SwitchCase", "CP
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CProject12_goto", "CProject12_goto\CProject12_goto.vcxproj", "{B3A29C08-563B-4A96-91E3-9BD716A122E6}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CProject14", "CProject14\CProject14.vcxproj", "{0B103249-D589-45FE-A425-BA76E1CCA10F}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CProject14_loop", "CProject14\CProject14.vcxproj", "{0B103249-D589-45FE-A425-BA76E1CCA10F}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CProject15_Gameloop", "CProject15_Gameloop\CProject15_Gameloop.vcxproj", "{962DD66F-81F9-4650-AACA-19EE1BC58DF1}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -171,6 +173,14 @@ Global
 		{0B103249-D589-45FE-A425-BA76E1CCA10F}.Release|x64.Build.0 = Release|x64
 		{0B103249-D589-45FE-A425-BA76E1CCA10F}.Release|x86.ActiveCfg = Release|Win32
 		{0B103249-D589-45FE-A425-BA76E1CCA10F}.Release|x86.Build.0 = Release|Win32
+		{962DD66F-81F9-4650-AACA-19EE1BC58DF1}.Debug|x64.ActiveCfg = Debug|x64
+		{962DD66F-81F9-4650-AACA-19EE1BC58DF1}.Debug|x64.Build.0 = Debug|x64
+		{962DD66F-81F9-4650-AACA-19EE1BC58DF1}.Debug|x86.ActiveCfg = Debug|Win32
+		{962DD66F-81F9-4650-AACA-19EE1BC58DF1}.Debug|x86.Build.0 = Debug|Win32
+		{962DD66F-81F9-4650-AACA-19EE1BC58DF1}.Release|x64.ActiveCfg = Release|x64
+		{962DD66F-81F9-4650-AACA-19EE1BC58DF1}.Release|x64.Build.0 = Release|x64
+		{962DD66F-81F9-4650-AACA-19EE1BC58DF1}.Release|x86.ActiveCfg = Release|Win32
+		{962DD66F-81F9-4650-AACA-19EE1BC58DF1}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
